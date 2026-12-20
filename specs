@@ -1,0 +1,16 @@
+Priority:
+Markdown support
+Regular Tags and Pages as Tags
+Other user to make suggestions
+Each page would have a table with the 4 main properties (each being a page/tag themself) and whether it satisfies it, inconclusive, or counter-example showing it doesn't
+Filter for pages with a certain tag(s)
+Each page would have a section below the main properties covering what has been discovered empirically or mathematical about this definition of a feature, making sure to include counter-examples
+Then a section of papers who use that definition (each paper should have its own page and a list of definitions that are compatible with that paper's findings
+At the bottom of a definition's page would be a diagram showing definitions that generalize or refine it
+
+Medium Priority:
+Some system to grant edit approving privileges to published researchers (ORCID?)
+When filtering by tag(s), give a count of how many
+
+Low Priority:
+Comment section for discussions, comment of usefulness, opinions, disagreements, editorial/expert qualifications
